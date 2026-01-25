@@ -30,6 +30,9 @@ This structure is designed to be approachable for new members while remaining te
 ---
 
 **Author:** Collin Quirke  
-**Institution:** Liberty University Rocketry
-**Team:** Propulsion 
+
+**Team:** Liberty University Rocketry
+
+**Sub-Team:** Propulsion 
+
 **Time Frame:** October 2025 - Mar 2026
