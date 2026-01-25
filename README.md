@@ -27,6 +27,9 @@ The onboarding material covers material such as:
 
 This structure is designed to be approachable for new members while remaining technically precise.
 
-## Author
-Collin Quirke
-Rocketry Year 2 (Fall 2025 - Spring 2026)
+---
+
+**Author:** Collin Quirke  
+**Institution:** Liberty University Rocketry
+**Team:** Propulsion 
+**Time Frame:** October 2025 - Mar 2026
