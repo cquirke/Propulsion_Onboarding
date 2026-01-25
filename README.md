@@ -24,6 +24,7 @@ The onboarding material covers material such as:
 - Design, analysis, and review workflows
 - Documentation and version control practices
 - Safety, testing philosophy, and engineering rigor
+
 This structure is designed to be approachable for new members while remaining technically precise.
 
 ## Author
